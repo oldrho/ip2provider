@@ -83,6 +83,7 @@
 162.247.112.0/21 rackspace unknown unknown
 166.86.0.0/22 rackspace unknown unknown
 166.86.0.0/24 rackspace unknown unknown
+166.86.64.0/18 rackspace unknown unknown
 168.235.224.0/20 rackspace unknown unknown
 172.99.64.0/19 rackspace unknown unknown
 172.99.64.0/19 rackspace unknown unknown
